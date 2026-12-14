@@ -20,9 +20,9 @@
 - Plash
 - Phoenix
 - A/B Street
-- percollate
 
 ## Archived:
+- TabbyML
 - Ueli
 - windsurf.vim
 - UI-TARS
@@ -35,6 +35,7 @@ _None_
 
 ## Rebranded / Moved:
 - LibreChat (Moved to: https://github.com/LibreChat-AI/LibreChat)
+- R2R (Moved to: https://github.com/ehl-markets/R2R)
 - Pelican Panel (Moved to: https://github.com/pelican/panel)
 - Spotube (Moved to: https://github.com/team-spotube/spotube)
 - Supersonic (Moved to: https://github.com/supersonic-app/supersonic)
