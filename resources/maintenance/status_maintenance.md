@@ -15,6 +15,7 @@
 - GitHub Desktop - The Linux Fork
 - CodiMD
 - fullmoon
+- Pinchflat
 - STORM
 - Glass
 - Plash
